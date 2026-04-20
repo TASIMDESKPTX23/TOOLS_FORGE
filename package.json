@@ -1,0 +1,12 @@
+{
+  "name": "tools-forge-functions",
+  "version": "1.0.0",
+  "description": "Backend functions for Tools Forge",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.24.0"
+  },
+  "devDependencies": {},
+  "engines": {
+    "node": "18.x"
+  }
+}
